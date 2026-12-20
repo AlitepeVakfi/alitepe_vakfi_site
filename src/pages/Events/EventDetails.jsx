@@ -10,7 +10,9 @@ import {
   LuTag,
 } from 'react-icons/lu';
 import NewsCard from '../../components/news/NewsCard';
+import VideoEmbed from '../../components/news/VideoEmbed';
 import Lightbox from '../../components/ui/Lightbox';
+import { GlobeMark } from '../../components/ui/Ornaments';
 import PageHeader from '../../components/ui/PageHeader';
 import Reveal from '../../components/ui/Reveal';
 import SectionHeading from '../../components/ui/SectionHeading';
@@ -136,6 +138,30 @@ const NewsArticle = ({ item }) => {
           </aside>
         </div>
       </section>
+
+      {item.video && (
+        <section className="relative isolate overflow-hidden border-y border-brand-800 bg-brand-950 py-16 text-white sm:py-24">
+          <GlobeMark className="pointer-events-none absolute top-1/2 -right-44 -z-10 w-[38rem] -translate-y-1/2 text-white/[0.05]" />
+          <div className="wrapper grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-7">
+              <Reveal>
+                <VideoEmbed video={item.video} />
+              </Reveal>
+            </div>
+            <div className="lg:col-span-5">
+              <Reveal delay={100}>
+                <p className="eyebrow text-accent-300">Video</p>
+                <h2 className="mt-4 font-serif text-[2.25rem] leading-[1.1] font-medium tracking-tight sm:text-5xl">
+                  {item.video.title}
+                </h2>
+                {item.video.note && (
+                  <p className="mt-5 text-lg leading-relaxed text-white/70">{item.video.note}</p>
+                )}
+              </Reveal>
+            </div>
+          </div>
+        </section>
+      )}
 
       {galleryImages.length > 0 && (
         <section className="border-y border-line bg-sand/70 py-16 sm:py-24">
