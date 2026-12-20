@@ -14,6 +14,24 @@ import { asset, cdn } from './site'
 
 export const news = [
   {
+    slug: 'din-dunya-iliskisi-konferansi',
+    title: '“Din-Dünya İlişkisi” Konferansı',
+    category: 'Konferans',
+    date: '2026-12-05',
+    time: '14:00',
+    location: 'Ali Tepe Vakfı',
+    speaker: 'Prof. Dr. Mustafa Erdem',
+    cover: asset('events/din-dunya-iliskisi/foto_1.webp'),
+    summary:
+      'Ali Tepe Vakfı’nda düzenlenen “Din-Dünya İlişkisi” konferansı, Eski Ankara Milletvekili Prof. Dr. Mustafa Erdem’in katılımıyla gerçekleştirildi. Programda din ile dünya hayatı arasındaki ilişki ele alındı.',
+    body: [
+      'Ali Tepe Vakfı olarak düzenlediğimiz “Din-Dünya İlişkisi” konferansını, 5 Aralık 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda gerçekleştirdik. Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun davetiyle düzenlenen programa, Eski Ankara Milletvekili Prof. Dr. Mustafa Erdem konuşmacı olarak katıldı.',
+      'Prof. Dr. Mustafa Erdem, konuşmasında din ile dünya hayatı arasındaki ilişkiyi ele aldı. Konferansa davetlilerimiz ve misafirlerimiz katıldı.',
+      'Katılımlarından dolayı Prof. Dr. Mustafa Erdem’e ve programımıza katılan tüm davetlilere teşekkür ediyor; eğitim, kültür ve toplumsal farkındalık alanındaki buluşmalarımızı sürdürmeye devam edeceğimizi bildiriyoruz.',
+    ],
+    gallery: { folder: 'din-dunya-iliskisi', count: 4, local: true },
+  },
+  {
     slug: 'gonul-medeniyetimizin-iletisim-dili-konferansi',
     title: 'Gönül Medeniyetimizin İletişim Dili Konferansını Gerçekleştirdik',
     category: 'Konferans',
