@@ -26,7 +26,7 @@ export const news = [
       'Ali Tepe Vakfı’nda düzenlenen “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansı, Yazar Cemal Yavuz’un katılımıyla gerçekleştirildi. Konferansta Türk milliyetçiliğinin dünü ve bugünü ele alındı. Programa Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da katıldı.',
     body: [
       'Ali Tepe Vakfı olarak düzenlediğimiz “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansını, 26 Aralık 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda gerçekleştirdik. Programa Yazar Cemal Yavuz konuşmacı olarak katıldı.',
-      'Konferansta, Yazar Cemal Yavuz’un konuşmasıyla Türk milliyetçiliğinin dünü ve bugünü ele alındı. Programa davetlilerimiz ve misafirlerimiz katıldı; Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
+      'Konferansta, Yazar Cemal Yavuz’un konuşmasıyla Türk milliyetçiliğinin dünü ve bugünü ele alındı. Programa davetlilerimiz ve misafirlerimiz katıldı; Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
       'Programın ardından Yazar Cemal Yavuz’un kitapları katılımcılara dağıtıldı.',
       'Katılımlarından dolayı Yazar Cemal Yavuz’a ve tüm davetlilere teşekkür ediyoruz.',
     ],
@@ -81,7 +81,7 @@ export const news = [
       'Ali Tepe Vakfı’nda düzenlenen “Gönül Medeniyetimizin İletişim Dili” konferansı, Araştırmacı Yazar ve İletişim Uzmanı İlhan Tatar’ın katılımıyla gerçekleştirildi. “İletişim, Empati ve Odaklanma” alt başlığıyla düzenlenen programda, iletişimin gönül temelli boyutları ele alındı. Programa Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da katıldı.',
     body: [
       'Ali Tepe Vakfı olarak düzenlediğimiz “Gönül Medeniyetimizin İletişim Dili” konferansını, 7 Kasım 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda gerçekleştirdik. “İletişim, Empati ve Odaklanma” alt başlığıyla düzenlenen programa davetliler katıldı.',
-      'Konferansta, iletişimin yalnızca kelimelerle kurulan bir ilişki olmadığı; dinleme, anlama ve empati kurma becerilerinin de iletişimin temelini oluşturduğu vurgulandı. Gönül medeniyetimizin iletişim dilini şekillendiren samimiyet, saygı, sabır ve karşıdakini anlamaya çalışma gibi değerler ele alındı. Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
+      'Konferansta, iletişimin yalnızca kelimelerle kurulan bir ilişki olmadığı; dinleme, anlama ve empati kurma becerilerinin de iletişimin temelini oluşturduğu vurgulandı. Gönül medeniyetimizin iletişim dilini şekillendiren samimiyet, saygı, sabır ve karşıdakini anlamaya çalışma gibi değerler ele alındı. Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
       'Araştırmacı Yazar ve İletişim Uzmanı İlhan Tatar’ın konuşmasında iletişim, empati ve odaklanma kavramları gönül medeniyetimiz perspektifinden ele alındı; gündelik hayatta kurulan ilişkilerde odaklanmanın ve karşıdakini gerçekten dinlemenin önemine dikkat çekildi.',
       'Programın sonunda konuşmacı İlhan Tatar’a plaket takdim edildi.',
       'Katılımlarından dolayı İlhan Tatar’a ve tüm davetlilere teşekkür ediyor; iletişim, kültür ve medeniyet alanındaki buluşmalarımızı sürdürmeye devam edeceğimizi bildiriyoruz.',
@@ -100,7 +100,7 @@ export const news = [
       'Vakfımızda Prof. Dr. Özcan Yeniçeri’nin konuşmacı olarak katıldığı “Gençlik ve Gelecek” konulu konferansı düzenledik. Programın ardından Mütevelli Heyeti Başkanımız Dr. Reşat Doğru, Yeniçeri’ye plaket takdim etti.',
     body: [
       'Ali Tepe Çağdaş Eğitim ve Sağlık Vakfı olarak, 24 Ekim 2026 Cumartesi günü saat 14.00’te Ankara’daki vakıf merkezimizde Prof. Dr. Özcan Yeniçeri’yi ağırladık. “Gençlik ve Gelecek” başlıklı konferansta davetlilerimiz bir araya geldi.',
-      'Prof. Dr. Özcan Yeniçeri, konferansın konusu olan gençlik ve geleceğe ilişkin görüşlerini katılımcılarla paylaştı. Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
+      'Prof. Dr. Özcan Yeniçeri, konferansın konusu olan gençlik ve geleceğe ilişkin görüşlerini katılımcılarla paylaştı. Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
       'Konferansın ardından Dr. Reşat Doğru, katılımı ve katkıları dolayısıyla Prof. Dr. Özcan Yeniçeri’ye teşekkür plaketi takdim etti. Plaket takdimi sırasında birlikte hatıra fotoğrafları çekildi.',
       'Davetimizi kabul eden Prof. Dr. Özcan Yeniçeri’ye ve konferansımıza katılan tüm misafirlerimize teşekkür ederiz.',
     ],
@@ -116,11 +116,11 @@ export const news = [
     speaker: 'Dr. Reşat Doğru ve Uzm. Dr. Sametcan Demirci',
     cover: cdn('events/acilis_programi/foto_7.webp'),
     summary:
-      '2026-2027 eğitim ve öğretim yılı açılış programımız, mütevelli heyetimizin, öğrencilerimizin ve davetlilerin katılımıyla Ali Tepe Vakfı’nda gerçekleştirildi. Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun açılış konuşmasıyla başlayan programda, bağımlılıkları konu alan “Bir Milletin Sessiz Çığlığı” adlı kitabın tanıtımı Dr. Reşat Doğru ve Uzm. Dr. Sametcan Demirci tarafından yapıldı.',
+      '2026-2027 eğitim ve öğretim yılı açılış programımız, mütevelli heyetimizin, öğrencilerimizin ve davetlilerin katılımıyla Ali Tepe Vakfı’nda gerçekleştirildi. Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun açılış konuşmasıyla başlayan programda, bağımlılıkları konu alan “Bir Milletin Sessiz Çığlığı” adlı kitabın tanıtımı Dr. Reşat Doğru ve Uzm. Dr. Sametcan Demirci tarafından yapıldı.',
     body: [
       'Ali Tepe Vakfı olarak 2026-2027 eğitim ve öğretim yılının açılışını, 10 Ekim 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda düzenlenen programla gerçekleştirdik. Programa mütevelli heyetimiz, öğrencilerimiz ve çok sayıda davetli katıldı.',
-      'Program, Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun açılış konuşmasıyla başladı.',
-      'Programın en öne çıkan bölümünde, bağımlılıkları konu alan “Bir Milletin Sessiz Çığlığı” adlı kitabın tanıtımı Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru ve Uzm. Dr. Sametcan Demirci tarafından yapıldı. Tanıtımda, bağımlılıkların toplumumuz için bir beka sorunu olduğu vurgulandı.',
+      'Program, Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun açılış konuşmasıyla başladı.',
+      'Programın en öne çıkan bölümünde, bağımlılıkları konu alan “Bir Milletin Sessiz Çığlığı” adlı kitabın tanıtımı Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru ve Uzm. Dr. Sametcan Demirci tarafından yapıldı. Tanıtımda, bağımlılıkların toplumumuz için bir beka sorunu olduğu vurgulandı.',
       'Kitaba katkı yapan öğrencilerimiz de bağımlılıklar ve zararları hakkında kısa konuşmalar yaptı; vakfımızın desteklerine ilişkin duygu ve düşüncelerini paylaştı.',
       'Program, kapanış konuşmasının ardından sona erdi. Emeği geçen konuşmacılara, öğrencilerimize ve tüm davetlilere teşekkür ediyor; 2026-2027 eğitim ve öğretim yılının hayırlı olmasını diliyoruz.',
     ],
