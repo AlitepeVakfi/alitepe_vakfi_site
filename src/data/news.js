@@ -41,11 +41,11 @@ export const news = [
     location: 'Ali Tepe Vakfı',
     cover: asset('events/anma-programi/kapak.webp'),
     summary:
-      'Ali Tepe Vakfı’nda düzenlenen anma programında merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş rahmet ve minnetle anıldı. Programda Kur’an-ı Kerim tilaveti ve Mevlid-i Şerif okundu, dualar edildi; Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun konuşmasıyla başlayan programda Tokat Eski Valisi Mustafa Taşkesen, DİMES Yönetim Kurulu Üyesi Ali Rıza Diren ve Muğla Eski Valisi Amir Çiçek de birer konuşma yaptı.',
+      'Ali Tepe Vakfı’nda düzenlenen anma programında merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş rahmet ve minnetle anıldı. Programda Kur’an-ı Kerim tilaveti ve Mevlid-i Şerif okundu, dualar edildi; Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun konuşmasıyla başlayan programda Tokat Eski Valisi Mustafa Taşkesen, Muğla Eski Valisi Amir Çiçek ve DİMES Yönetim Kurulu Üyesi Ali Rıza Diren de birer konuşma yaptı.',
     body: [
       'Ali Tepe Vakfı olarak merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş için 19 Aralık 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda anma programı düzenledik.',
       'Programda Kur’an-ı Kerim tilaveti ve Mevlid-i Şerif okundu, dualar edildi; merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş rahmet ve minnetle anıldı.',
-      'Program, Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun konuşmasıyla başladı. Doğru’nun ardından Tokat Eski Valisi Mustafa Taşkesen, DİMES Yönetim Kurulu Üyesi Ali Rıza Diren ve Muğla Eski Valisi Amir Çiçek’e de söz verildi.',
+      'Program, Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun konuşmasıyla başladı. Programda Tokat Eski Valisi Mustafa Taşkesen, Muğla Eski Valisi Amir Çiçek ve DİMES Yönetim Kurulu Üyesi Ali Rıza Diren de konuştu.',
       'Katılımlarından dolayı tüm davetlilerimize teşekkür ediyor; merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş’a Allah’tan rahmet, ailelerine ve sevenlerine sabır ve başsağlığı diliyoruz.',
     ],
     gallery: { folder: 'anma-programi', count: 10, local: true },
