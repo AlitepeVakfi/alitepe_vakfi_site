@@ -14,6 +14,25 @@ import { asset, cdn } from './site'
 
 export const news = [
   {
+    slug: 'turk-milliyetciliginin-dunu-ve-bugunu-konferansi',
+    title: '“Türk Milliyetçiliğinin Dünü ve Bugünü” Konferansı',
+    category: 'Konferans',
+    date: '2026-12-26',
+    time: '14:00',
+    location: 'Ali Tepe Vakfı',
+    speaker: 'Yazar Cemal Yavuz',
+    cover: asset('events/turk-milliyetciliginin-dunu-ve-bugunu/kapak.webp'),
+    summary:
+      'Ali Tepe Vakfı’nda düzenlenen “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansı, Yazar Cemal Yavuz’un katılımıyla gerçekleştirildi. Konferansta Türk milliyetçiliğinin dünü ve bugünü ele alındı. Programa Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da katıldı.',
+    body: [
+      'Ali Tepe Vakfı olarak düzenlediğimiz “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansını, 26 Aralık 2026 Cumartesi günü saat 14.00’te Ali Tepe Vakfı’nda gerçekleştirdik. Programa Yazar Cemal Yavuz konuşmacı olarak katıldı.',
+      'Konferansta, Yazar Cemal Yavuz’un konuşmasıyla Türk milliyetçiliğinin dünü ve bugünü ele alındı. Programa davetlilerimiz ve misafirlerimiz katıldı; Eski Devlet Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda yer aldı.',
+      'Programın ardından Yazar Cemal Yavuz’un kitapları katılımcılara dağıtıldı.',
+      'Katılımlarından dolayı Yazar Cemal Yavuz’a ve tüm davetlilere teşekkür ediyoruz.',
+    ],
+    gallery: { folder: 'turk-milliyetciliginin-dunu-ve-bugunu', count: 4, local: true },
+  },
+  {
     slug: 'ali-tepe-orhan-ziya-diren-ve-osman-bas-anma-programi',
     title: 'Ali Tepe, Orhan Ziya Diren ve Osman Baş İçin Anma Programı',
     category: 'Anma Programı',
