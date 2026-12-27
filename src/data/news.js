@@ -39,7 +39,7 @@ export const news = [
     date: '2026-12-19',
     time: '14:00',
     location: 'Ali Tepe Vakfı',
-    cover: asset('events/anma-programi/foto_1.webp'),
+    cover: asset('events/anma-programi/kapak.webp'),
     summary:
       'Ali Tepe Vakfı’nda düzenlenen anma programında Ali Tepe, Orhan Ziya Diren ve Osman Baş rahmet ve minnetle anıldı. Programda Kur’an-ı Kerim tilaveti ve dualar edildi; Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da bir konuşma yaptı.',
     body: [
@@ -48,7 +48,7 @@ export const news = [
       'Mütevelli Heyeti Başkanımız Dr. Reşat Doğru da programda bir konuşma yaptı.',
       'Katılımlarından dolayı tüm davetlilerimize teşekkür ediyor; merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş’a Allah’tan rahmet, ailelerine ve sevenlerine sabır ve başsağlığı diliyoruz.',
     ],
-    gallery: { folder: 'anma-programi', count: 13, local: true },
+    gallery: { folder: 'anma-programi', count: 10, local: true },
   },
   {
     slug: 'din-dunya-iliskisi-konferansi',
