@@ -48,7 +48,7 @@ export const news = [
       'Program, Devlet Eski Bakanı ve Mütevelli Heyeti Başkanımız Dr. Reşat Doğru’nun konuşmasıyla başladı. Programda Tokat Eski Valisi Mustafa Taşkesen, Muğla Eski Valisi Amir Çiçek ve DİMES Yönetim Kurulu Üyesi Ali Rıza Diren de konuştu.',
       'Katılımlarından dolayı tüm davetlilerimize teşekkür ediyor; merhum Ali Tepe, Orhan Ziya Diren ve Osman Baş’a Allah’tan rahmet, ailelerine ve sevenlerine sabır ve başsağlığı diliyoruz.',
     ],
-    gallery: { folder: 'anma-programi', count: 10, local: true },
+    gallery: { folder: 'anma-programi', count: 8, local: true },
   },
   {
     slug: 'din-dunya-iliskisi-konferansi',
